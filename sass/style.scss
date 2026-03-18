@@ -1,0 +1,22 @@
+// reset
+@use "base/reset"; 
+
+
+@use "utilities/variables";
+@use "utilities/mixin";
+
+//navbar
+@use "layout/navbar";
+
+//home
+@use "pages/home";
+
+//footer
+@use "layout/footer";
+
+//pagina destinos
+@use "pages/destinos";
+
+// pagina contacto (form)
+@use "pages/contacto";
+

@@ -1,0 +1,43 @@
+// variables
+@use "../utilities/variables" as *;
+
+//mixin
+@use "../utilities/mixin" as *;
+
+/* estilos de la navbar*/
+.navbar.custom-navbar{
+  background-color: $color-primario;
+}
+
+/* Texto blanco: marca + links */
+.navbar.custom-navbar .navbar-brand,
+.navbar.custom-navbar .navbar-nav .nav-link{
+  color: $color-tipografia;
+}
+
+/* Hover/focus (mantener blanco y dar feedback) */
+.navbar.custom-navbar .navbar-nav .nav-link:hover,
+.navbar.custom-navbar .navbar-nav .nav-link:focus{
+  color: $color-tipografia;
+  opacity: 0.85;
+}
+
+/* Tamaños */
+.navbar.custom-navbar .navbar-brand span{
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.navbar.custom-navbar .navbar-nav .nav-link{
+  font-size: 1.15rem;  /* menú más grande */
+  padding-left: 14px;
+  padding-right: 14px;
+}
+
+/* Estado activo visible */
+.navbar.custom-navbar .navbar-nav .nav-link.active{
+  color: $color-tipografia;
+  font-weight: 600;
+  opacity: 1;
+}

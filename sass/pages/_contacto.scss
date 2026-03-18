@@ -1,0 +1,46 @@
+@use "../utilities/variables" as *;
+
+/* estilos del formulario */
+.contacto {
+  max-width: 620px;
+  margin: 30px auto;
+  padding: 22px 16px; /* Box Model */
+}
+
+.contacto__form {
+  margin-top: 18px;
+  padding: 18px; /* Box Model */
+  border: 1px solid $color-borde-form;
+  border-radius: 14px;
+}
+
+.campo {
+  margin-bottom: 14px;
+
+  label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+  }
+
+  input {
+    width: 100%;
+    padding: 12px; /* Box Model */
+    border: 1px solid $color-borde-input;
+    border-radius: 10px;
+  }
+}
+
+.btn-enviar {
+  width: 100%;
+  padding: 12px;
+  border: 0;
+  border-radius: 10px;
+  background: $color-primario;
+  color: $color-tipografia;
+  cursor: pointer;
+
+  &:hover {
+    opacity: 0.9;
+  }
+}

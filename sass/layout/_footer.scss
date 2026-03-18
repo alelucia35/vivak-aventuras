@@ -1,0 +1,38 @@
+// variables
+@use "../utilities/variables" as *;
+
+//mixin
+@use "../utilities/mixin" as *;
+
+/*estilos footer*/
+.site-footer {
+  background-color: $color-primario;
+  color: $color-tipografia;
+  padding: 34px 16px;
+  text-align: center;
+}
+
+.site-footer__inner {
+  @include container;
+}
+
+.site-footer__nav {
+  @include flexbox(column, stretch, 18px);
+  margin-bottom: 26px;
+}
+
+.site-footer__link {
+  color: $color-tipografia;
+  text-decoration: none;
+}
+
+.site-footer__link:hover,
+.site-footer__link:focus {
+  text-decoration: underline;
+  opacity: 0.9;
+}
+
+.site-footer__copy {
+  margin: 0;
+  opacity: 0.9;
+}

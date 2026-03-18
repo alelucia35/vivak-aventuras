@@ -1,0 +1,126 @@
+// variables
+@use "../utilities/variables" as *;
+
+//mixin
+@use "../utilities/mixin" as *;
+
+
+/* section hero */
+.banner-split {
+  margin: 30px 0;
+}
+
+.banner-split__inner {
+  @include flexbox(row, center, 22px);
+  @include container;
+
+  padding: 22px 16px;
+}
+
+.banner-split__text {
+  flex: 1 1 55%;
+
+  h1 {
+    margin-bottom: 25px;
+  }
+}
+
+.banner-split__media {
+  flex: 1 1 45%;
+}
+
+.banner-split__img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 14px;
+}
+
+/* Sección: ¿Qué incluye? estilos */
+.includes {
+  margin: 100px;
+}
+
+.includes__title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 28px;
+}
+
+.includes__grid {
+  @include flexbox(row, stretch, 22px);
+
+  flex-wrap: wrap;
+}
+
+.includes__item {
+  flex: 1 1 calc(50% - 22px);
+  padding: 18px 18px 22px;
+  border-bottom: 1px solid $color-borde-suave;
+}
+
+.includes__heading {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.includes__text {
+  margin: 0;
+  opacity: 0.8;
+  line-height: 1.5;
+}
+
+/* Mobile: 1 columna */
+@media (max-width: 768px){
+  .banner-split__inner{
+    flex-direction: column;
+  }
+}
+
+/* Sección: ¿Qué incluye? estilos*/
+.includes{
+  margin: 100px;
+}
+
+.includes__title{
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 28px;
+}
+
+.includes__grid{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.includes__item{
+  flex: 1 1 calc(50% - 22px); /* 2 columnas en desktop */
+  padding: 18px 18px 22px;    /* Box Model (padding) */
+  border-bottom: 1px solid rgba(0,0,0,.15); /* “línea” como la imagen */
+}
+
+.includes__heading{
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.includes__text{
+  margin: 0;
+  opacity: .8;
+  line-height: 1.5;
+}
+
+/* Mobile: 1 columna */
+@media (max-width: 768px){
+  .includes__item{
+    flex: 1 1 100%;
+  }
+  .includes__title{
+    font-size: 1.6rem;
+  }
+}
